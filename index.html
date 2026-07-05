@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài Tập Điền Từ Tiếng Anh</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f9f4;
+            color: #333;
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: #fff;
+        }
+        h2 {
+            color: #2e7d32;
+            text-align: center;
+        }
+        .reference-img {
+            display: block;
+            margin: 0 auto 20px auto;
+            max-width: 100%;
+            height: auto;
+            border: 2px solid #a5d6a7;
+            border-radius: 8px;
+        }
+        .word-bank {
+            background-color: #e8f5e9;
+            border: 2px dashed #81c784;
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-bottom: 25px;
+            border-radius: 5px;
+        }
+        .word-item {
+            display: inline-block;
+            background-color: #ff5252;
+            color: white;
+            padding: 5px 15px;
+            margin: 5px;
+            border-radius: 15px;
+        }
+        .question-list {
+            margin-bottom: 20px;
+        }
+        .question-item {
+            font-size: 1.1em;
+            margin: 15px 0;
+            line-height: 1.6;
+        }
+        select {
+            padding: 5px 10px;
+            font-size: 1em;
+            border: 2px solid #ccc;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        select:focus {
+            outline: none;
+            border-color: #4caf50;
+        }
+        button {
+            display: block;
+            width: 100%;
+            background-color: #4caf50;
+            color: white;
+            border: none;
+            padding: 12px;
+            font-size: 1.1em;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        .result-container {
+            margin-top: 25px;
+            padding: 15px;
+            border-radius: 5px;
+            display: none;
+        }
+        .score {
+            font-size: 1.3em;
+            font-weight: bold;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        .explanation {
+            background-color: #f9f9f9;
+            border-left: 5px solid #2196f3;
+            padding: 10px 15px;
+            margin-top: 15px;
+            border-radius: 0 5px 5px 0;
+        }
+        .correct {
+            color: #2e7d32;
+            font-weight: bold;
+        }
+        .incorrect {
+            color: #c62828;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Bài Tập: Chọn Từ Thích Hợp Điền Vào Chỗ Trống</h2>
+
+    <!-- Tham chiếu đến hình ảnh gốc -->
+    <p style="text-align: center; color: #666; font-style: italic;">Dựa trên hình ảnh minh họa từ tệp: <strong>image_472619.png</strong></p>
+
+    <!-- Hộp từ vựng gợi ý -->
+    <div class="word-bank">
+        Từ vựng gợi ý (Cần chia lại thì phù hợp với chủ ngữ): <br>
+        <span class="word-item">brush</span>
+        <span class="word-item">fly</span>
+        <span class="word-item">clean</span>
+        <span class="word-item">do</span>
+        <span class="word-item">have</span>
+    </div>
+
+    <!-- Danh sách câu hỏi -->
+    <div class="question-list">
+        <div class="question-item">
+            1. Nick 
+            <select id="q1">
+                <option value="">-- Chọn từ --</option>
+                <option value="brush">brush</option>
+                <option value="brushes">brushes</option>
+                <option value="fly">fly</option>
+                <option value="clean">clean</option>
+            </select>
+            his teeth every day. <span id="res1"></span>
+        </div>
+
+        <div class="question-item">
+            2. They 
+            <select id="q2">
+                <option value="">-- Chọn từ --</option>
+                <option value="fly">fly</option>
+                <option value="flies">flies</option>
+                <option value="clean">clean</option>
+                <option value="have">have</option>
+            </select>
+            their kites every afternoon. <span id="res2"></span>
+        </div>
+
+        <div class="question-item">
+            3. We 
+            <select id="q3">
+                <option value="">-- Chọn từ --</option>
+                <option value="have">have</option>
+                <option value="has">has</option>
+                <option value="do">do</option>
+                <option value="brush">brush</option>
+            </select>
+            English lesson on Wednesdays. <span id="res3"></span>
+        </div>
+
+        <div class="question-item">
+            4. My mother 
+            <select id="q4">
+                <option value="">-- Chọn từ --</option>
+                <option value="clean">clean</option>
+                <option value="cleans">cleans</option>
+                <option value="do">do</option>
+                <option value="does">does</option>
+            </select>
+            the house every day. <span id="res4"></span>
+        </div>
+
+        <div class="question-item">
+            5. Johnny 
+            <select id="q5">
+                <option value="">-- Chọn từ --</option>
+                <option value="do">do</option>
+                <option value="does">does</option>
+                <option value="have">have</option>
+                <option value="brushes">brushes</option>
+            </select>
+            his homework after dinner. <span id="res5"></span>
+        </div>
+    </div>
+
+    <button onclick="checkAnswers()">Nộp bài & Xem giải thích</button>
+
+    <!-- Phần hiển thị kết quả và giải thích -->
+    <div id="resultContainer" class="result-container">
+        <div id="scoreBox" class="score"></div>
+        
+        <h3>Giải thích chi tiết:</h3>
+        
+        <div class="explanation">
+            <strong>Câu 1:</strong> Đáp án đúng là <strong>brushes</strong>. <br>
+            <em>Giải thích:</em> Hành động đánh răng (hình số 1). Chủ ngữ là "Nick" (ngôi thứ 3 số ít) nên động từ "brush" phải thêm đuôi "-es" thành "brushes".
+        </div>
+
+        <div class="explanation">
+            <strong>Câu 2:</strong> Đáp án đúng là <strong>fly</strong>. <br>
+            <em>Giải thích:</em> Hành động thả diều (hình số 2). Chủ ngữ là "They" (số nhiều) nên động từ giữ nguyên mẫu là "fly".
+        </div>
+
+        <div class="explanation">
+            <strong>Câu 3:</strong> Đáp án đúng là <strong>have</strong>. <br>
+            <em>Giải thích:</em> Hành động có tiết học (hình số 3). Cụm từ cố định là "have English lesson". Chủ ngữ là "We" nên động từ giữ nguyên là "have".
+        </div>
+
+        <div class="explanation">
+            <strong>Câu 4:</strong> Đáp án đúng là <strong>cleans</strong>. <br>
+            <em>Giải thích:</em> Hành động lau/dọn dẹp nhà cửa (hình số 4). Chủ ngữ là "My mother" (ngôi thứ 3 số ít) nên động từ "clean" phải thêm "s" thành "cleans".
+        </div>
+
+        <div class="explanation">
+            <strong>Câu 5:</strong> Đáp án đúng là <strong>does</strong>. <br>
+            <em>Giải thích:</em> Hành động làm bài tập về nhà (hình số 5). Cụm từ cố định là "do homework". Chủ ngữ là "Johnny" (ngôi thứ 3 số ít) nên động từ "do" đổi thành "does".
+        </div>
+    </div>
+
+    <script>
+        function checkAnswers() {
+            // Đáp án chính xác
+            const correctAnswers = {
+                q1: "brushes",
+                q2: "fly",
+                q3: "have",
+                q4: "cleans",
+                q5: "does"
+            };
+
+            let score = 0;
+            const totalQuestions = 5;
+
+            // Kiểm tra từng câu
+            for (let i = 1; i <= totalQuestions; i++) {
+                const userAns = document.getElementById("q" + i).value;
+                const resSpan = document.getElementById("res" + i);
+
+                if (userAns === correctAnswers["q" + i]) {
+                    score++;
+                    resSpan.innerHTML = "  <span class='correct'>✓ Đúng</span>";
+                } else {
+                    resSpan.innerHTML = "  <span class='incorrect'>✗ Sai (Đáp án: " + correctAnswers["q" + i] + ")</span>";
+                }
+            }
+
+            // Hiển thị khung kết quả
+            const resultContainer = document.getElementById("resultContainer");
+            const scoreBox = document.getElementById("scoreBox");
+            
+            resultContainer.style.display = "block";
+            scoreBox.innerHTML = "Kết quả của bạn: " + score + "/" + totalQuestions + " câu đúng.";
+            
+            if(score === totalQuestions) {
+                scoreBox.style.color = "#2e7d32";
+            } else {
+                scoreBox.style.color = "#d32f2f";
+            }
+
+            // Cuộn trang xuống phần kết quả
+            resultContainer.scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+
+</body>
+</html>
